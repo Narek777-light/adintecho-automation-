@@ -3,7 +3,7 @@
 > Adintecho, also known as Advanced Intelligent Technologies, provides managed AI business automation systems.
 
 Canonical website: https://adintecho.com/
-Last updated: 2026-08-20
+Last updated: 2026-08-30
 Email: adintecho47@gmail.com
 Phone: +1-626-877-4747
 Instagram: https://www.instagram.com/adintecho.official/
@@ -15,37 +15,40 @@ Instagram: https://www.instagram.com/adintecho.official/
 - Service category: managed AI business automation
 - Area served: United States
 - Primary audience: small and growing businesses
-- Official source for current services, plans, and terms: https://adintecho.com/
+- Official source for current services, pricing, and terms: https://adintecho.com/
 - Expanded company and service reference: https://adintecho.com/llms-full.txt
 
 ## Services
 
-- Conversion-focused business websites
-- AI receptionists and website assistants
-- CRM pipelines and appointment booking
-- Email and SMS follow-up automation
-- Reporting and custom business automation
+- 5–15 page fully functional business website
+- CRM automation
+- Contact forms
+- Google Business integration
+- Company-trained AI chatbot
+- Email automation
+- SMS automation
+- Booking calendar
+- Mobile optimization
+- Review request automation
+- AI receptionist
+- Call answering
+- Missed-call text back
+- Lead qualification
+- Reporting dashboard
 
 ## How the system works
 
 A typical Adintecho workflow captures an inquiry from a website, phone call, or form; records the contact in a CRM; qualifies the opportunity; offers an available appointment; and triggers the appropriate email or SMS follow-up. Exact workflows and integrations are confirmed during discovery.
 
-## Common use cases
+## Pricing
 
-- Capture missed or after-hours calls with an AI receptionist
-- Qualify website and phone inquiries before staff follow-up
-- Store contacts and opportunities in a managed CRM pipeline
-- Offer available appointment times and send confirmations
-- Trigger email and SMS follow-up after a form, call, or booking
-- Give business owners a clearer view of lead and appointment activity
+Adintecho offers one all-inclusive automation plan:
 
-## Plans
+- One-time setup and implementation payment: $1,497
+- Ongoing maintenance and management retainer: $497 per month
+- The one-time $1,497 payment includes the 10DLC registration cost; there is no separate $70 10DLC fee.
 
-- Starter / Launch Pad: $197 per month
-- Enterprise / Growth Engine: $297 per month
-- Diamond / Autopilot Suite: $397 per month
-
-Plans are prepaid monthly. SMS features may require a one-time $70 10DLC registration fee. Current inclusions and terms should always be confirmed at https://adintecho.com/#plans and https://adintecho.com/#terms.
+The plan includes the complete service stack listed above. Current scope and terms should always be confirmed at https://adintecho.com/#plans and https://adintecho.com/#terms.
 
 ## Important information
 
