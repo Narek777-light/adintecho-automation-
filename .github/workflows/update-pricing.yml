@@ -1,0 +1,87 @@
+name: Update Adintecho pricing
+
+on:
+  push:
+    paths:
+      - '.github/workflows/update-pricing.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  update-pricing:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Apply pricing update
+        shell: python
+        run: |
+          from pathlib import Path
+
+          path = Path('index.html')
+          text = path.read_text(encoding='utf-8')
+
+          replacements = {
+            '"dateModified":"2026-08-20"': '"dateModified":"2026-08-30"',
+            '"hasOfferCatalog":{"@type":"OfferCatalog","name":"Adintecho monthly plans","itemListElement":[{"@type":"Offer","name":"Launch Pad","url":"https://adintecho.com/#plans","price":"197","priceCurrency":"USD","category":"Starter AI business automation plan","availability":"https://schema.org/InStock","itemOffered":{"@type":"Service","name":"Launch Pad managed automation plan","description":"A professional digital foundation with a five-page website, CRM setup, contact forms, basic AI chatbot, mobile optimization, and booking calendar."}},{"@type":"Offer","name":"Growth Engine","url":"https://adintecho.com/#plans","price":"297","priceCurrency":"USD","category":"Growth AI business automation plan","availability":"https://schema.org/InStock","itemOffered":{"@type":"Service","name":"Growth Engine managed automation plan","description":"A managed website, CRM sales pipeline, email and SMS automation, review requests, and a company-trained AI chatbot."}},{"@type":"Offer","name":"Autopilot Suite","url":"https://adintecho.com/#plans","price":"397","priceCurrency":"USD","category":"Advanced AI business automation plan","availability":"https://schema.org/InStock","itemOffered":{"@type":"Service","name":"Autopilot Suite managed automation plan","description":"A premium managed website, advanced CRM, AI receptionist, call answering, lead qualification, follow-up, and reporting dashboard."}}]}': '"hasOfferCatalog":{"@type":"OfferCatalog","name":"Adintecho all-inclusive plan","itemListElement":[{"@type":"Offer","name":"Adintecho All-Inclusive Automation","url":"https://adintecho.com/#plans","price":"497","priceCurrency":"USD","category":"All-inclusive managed AI business automation","availability":"https://schema.org/InStock","priceSpecification":[{"@type":"UnitPriceSpecification","name":"One-time setup","price":"1497","priceCurrency":"USD"},{"@type":"UnitPriceSpecification","name":"Monthly managed service","price":"497","priceCurrency":"USD","unitText":"MONTH"}],"itemOffered":{"@type":"Service","name":"Adintecho All-Inclusive Automation","description":"A complete managed automation system with website, CRM, AI receptionist, booking, email and SMS automation, reporting, support, and applicable 10DLC registration included."}}]}',
+            '<section id="plans"><div class="wrap"><div class="section-head reveal"><div><div class="eyebrow">Simple monthly plans</div><h2 class="display">Choose your <span class="gradient-text">power level.</span></h2></div><p class="muted">Pre-paid monthly service with no long contract. Upgrade as your business grows.</p></div><div class="pricing-grid"><article class="card price reveal"><span class="tag">STARTER</span><h3>Launch Pad</h3><p class="muted">A professional digital foundation for small businesses.</p><div class="amount">$197 <small>/ month</small></div><ul class="features"><li>5-page website</li><li>CRM setup</li><li>Contact forms</li><li>Google Business integration</li><li>Basic AI chatbot</li><li>Mobile optimization</li><li>Booking calendar</li></ul><button class="btn" data-open="" data-plan="Starter — $197/month">Choose Starter</button></article><article class="card price featured reveal"><span class="tag">MOST POPULAR</span><h3>Growth Engine</h3><p class="muted">Automated follow-up and lead management for growing teams.</p><div class="amount gradient-text">$297 <small>/ month</small></div><ul class="features"><li>Everything in Starter</li><li>10-page website</li><li>CRM sales pipeline</li><li>Email automation</li><li>SMS automation*</li><li>Review request automation</li><li>Company-trained AI chatbot</li></ul><button class="btn btn-primary" data-open="" data-plan="Enterprise — $297/month">Choose Growth Engine</button></article><article class="card price reveal"><span class="tag">DIAMOND</span><h3>Autopilot Suite</h3><p class="muted">A complete AI front office for ambitious businesses.</p><div class="amount">$397 <small>/ month</small></div><ul class="features"><li>Everything in Growth Engine</li><li>Premium website</li><li>Advanced CRM</li><li>AI receptionist</li><li>Call answering</li><li>Missed-call text back*</li><li>Lead qualification</li><li>Reporting dashboard</li></ul><button class="btn" data-open="" data-plan="Diamond — $397/month">Choose Diamond</button></article></div><p class="muted" style="font-size:12px;margin-top:20px">* SMS features may require a one-time 10DLC registration fee.</p></div></section>': '<section id="plans"><div class="wrap"><div class="section-head reveal"><div><div class="eyebrow">One all-inclusive plan</div><h2 class="display">Everything your business needs. <span class="gradient-text">One system.</span></h2></div><p class="muted">A complete managed automation system with one setup investment and one simple monthly price.</p></div><div class="pricing-grid" style="grid-template-columns:minmax(0,760px);justify-content:center"><article class="card price featured reveal"><span class="tag">ALL-INCLUSIVE</span><h3>Adintecho Automation System</h3><p class="muted">We build, connect, launch, and manage the complete automation stack for your business.</p><div class="amount gradient-text">$1,497 <small>setup</small></div><div class="amount" style="font-size:34px;margin-top:4px">+ $497 <small>/ month</small></div><ul class="features"><li>Conversion-focused business website</li><li>CRM and sales pipeline</li><li>AI receptionist and call handling</li><li>AI website chatbot</li><li>Appointment booking automation</li><li>Email and SMS follow-up automation</li><li>Missed-call text back</li><li>Lead qualification and routing</li><li>Review request automation</li><li>Reporting and analytics dashboard</li><li>10DLC registration included when required</li><li>Ongoing management and support</li></ul><button class="btn btn-primary" data-open="" data-plan="All-Inclusive — $1,497 setup + $497/month">Start with Adintecho</button></article></div><p class="muted" style="font-size:12px;margin-top:20px;text-align:center">One-time setup: $1,497. Ongoing managed service: $497/month. Applicable 10DLC registration is included.</p></div></section>',
+            '<option>Starter — $197/month</option><option>Enterprise — $297/month</option><option>Diamond — $397/month</option><option>Not sure yet — help me choose</option>': '<option>All-Inclusive — $1,497 setup + $497/month</option><option>Not sure yet — I have a question</option>',
+            'By submitting, you acknowledge that Adintecho is a pre-paid monthly service. SMS features may require a one-time $70 10DLC registration fee.': 'By submitting, you acknowledge the $1,497 one-time setup investment and $497/month pre-paid managed service. Applicable 10DLC registration is included.',
+            'Plans using SMS Automation, Missed-Call Text Back, or SMS Review Requests require a <strong>one-time $70 10DLC registration fee</strong>. Registration is required by U.S. mobile carriers and The Campaign Registry. It is charged once per business, never monthly, and is a regulatory pass-through cost rather than an Adintecho service fee.': 'When carrier registration is required for SMS features, <strong>applicable 10DLC registration is included in your Adintecho setup</strong>. We handle the registration workflow as part of implementation so there is no separate Adintecho 10DLC registration charge.',
+            '<h3>SMS / 10DLC Compliance Fee</h3>': '<h3>SMS / 10DLC Compliance</h3>',
+            'Published plans currently start at <strong>$197 per month</strong>, with Growth Engine at <strong>$297 per month</strong> and Autopilot Suite at <strong>$397 per month</strong>. Plans are prepaid monthly. SMS features may require a one-time $70 10DLC registration fee. Review the <a href="#plans">plan details</a> and <a href="#terms">service terms</a> before subscribing.': 'Adintecho is <strong>$1,497 for one-time setup</strong> plus <strong>$497 per month</strong> for the ongoing managed service. The package includes the connected automation system, ongoing management and support, and applicable 10DLC registration. Review the <a href="#plans">plan details</a> and <a href="#terms">service terms</a> before subscribing.',
+            '<span>What is the 10DLC registration fee?</span>': '<span>Is 10DLC registration included?</span>',
+            'Businesses sending automated SMS in the United States generally need carrier registration. Plans using SMS may require a one-time registration fee.': 'Yes. When U.S. carrier registration is required for the SMS features in your system, applicable 10DLC registration is included in the setup.',
+            '<a href="#plans">Starter — $197/mo</a><a href="#plans">Enterprise — $297/mo</a><a href="#plans">Diamond — $397/mo</a>': '<a href="#plans">$1,497 setup</a><a href="#plans">$497/mo managed service</a><a href="#plans">10DLC included when applicable</a>',
+            '<option>Starter — $197/month</option><option>Enterprise — $297/month</option><option>Diamond — $397/month</option>': '<option>All-Inclusive — $1,497 setup + $497/month</option>',
+            '<div class="eyebrow">Simple monthly plans</div>': '<div class="eyebrow">One all-inclusive plan</div>'
+          }
+
+          missing = [old[:100] for old in replacements if old not in text]
+          if missing:
+              raise SystemExit('Expected source text missing; refusing partial update: ' + repr(missing))
+
+          for old, new in replacements.items():
+              text = text.replace(old, new)
+
+          old_terms = 'Your monthly payment is collected in advance and covers the month ahead. When payment is processed, your service month activates and our team allocates infrastructure, AI systems, and support resources to your account.'
+          new_terms = 'Your one-time $1,497 setup investment covers implementation and launch. The $497 monthly managed-service payment is collected in advance and covers the month ahead. When monthly payment is processed, your service month activates and our team allocates infrastructure, AI systems, and support resources to your account.'
+          if old_terms not in text:
+              raise SystemExit('Pre-paid terms source text missing')
+          text = text.replace(old_terms, new_terms)
+
+          old_refund = 'Because your service period begins when payment is made, <strong>all processed payments are final and non-refundable</strong>. This includes partial months and unused time during an active paid service period.'
+          new_refund = 'Because implementation begins after setup payment and each service period begins when monthly payment is made, <strong>processed setup and monthly payments are final and non-refundable</strong>. This includes partial months and unused time during an active paid service period.'
+          if old_refund not in text:
+              raise SystemExit('Refund terms source text missing')
+          text = text.replace(old_refund, new_refund)
+
+          forbidden = ['$197', '$297', '$397', '$70 10DLC', 'Starter —', 'Enterprise —', 'Diamond —', 'Launch Pad', 'Growth Engine', 'Autopilot Suite']
+          leftovers = [value for value in forbidden if value in text]
+          if leftovers:
+              raise SystemExit('Legacy pricing remains: ' + ', '.join(leftovers))
+
+          required = ['$1,497', '$497', '10DLC registration is included']
+          absent = [value for value in required if value not in text]
+          if absent:
+              raise SystemExit('Required new pricing text missing: ' + ', '.join(absent))
+
+          path.write_text(text, encoding='utf-8')
+      - name: Validate HTML pricing references
+        shell: bash
+        run: |
+          set -euo pipefail
+          ! grep -Eq '\$(197|297|397)|\$70 10DLC|Launch Pad|Growth Engine|Autopilot Suite|Starter —|Enterprise —|Diamond —' index.html
+          grep -Fq '$1,497' index.html
+          grep -Fq '$497' index.html
+          grep -Fq '10DLC registration is included' index.html
+      - name: Commit updated site and remove temporary workflow
+        shell: bash
+        run: |
+          set -euo pipefail
+          rm .github/workflows/update-pricing.yml
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add index.html .github/workflows/update-pricing.yml
+          git commit -m 'Replace legacy plans with all-inclusive pricing'
+          git push
