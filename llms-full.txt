@@ -1,9 +1,9 @@
 # Adintecho — Full Company and Service Reference
 
 Canonical source: https://adintecho.com/
-Last updated: 2026-08-20
+Last updated: 2026-08-30
 
-Adintecho, also known as Advanced Intelligent Technologies, provides managed AI business automation systems for small and growing businesses in the United States. The company can combine conversion-focused websites, AI receptionists, website assistants, CRM pipelines, appointment booking, email and SMS follow-up, review requests, and reporting into a coordinated workflow.
+Adintecho, also known as Advanced Intelligent Technologies, provides managed AI business automation systems for small and growing businesses in the United States. The company combines a conversion-focused website, AI receptionist, company-trained AI chatbot, CRM automation, appointment booking, email and SMS automation, review requests, lead qualification, and reporting into one coordinated service.
 
 ## Official identity and contact
 
@@ -16,52 +16,76 @@ Adintecho, also known as Advanced Intelligent Technologies, provides managed AI 
 - Area served: United States
 - Language: English
 
-## Services
+## All-inclusive service
 
-### Conversion-focused websites
+The Adintecho plan includes:
 
-Adintecho builds responsive business websites designed to explain an offer, collect inquiries, and connect visitors with the next appropriate step. Depending on the selected plan and confirmed scope, a website can connect to forms, chat, CRM, scheduling, email, SMS, and reporting.
+- 5–15 page fully functional website
+- CRM automation
+- Contact forms
+- Google Business integration
+- Company-trained AI chatbot
+- Email automation
+- SMS automation
+- Booking calendar
+- Mobile optimization
+- Review request automation
+- AI receptionist
+- Call answering
+- Missed-call text back
+- Lead qualification
+- Reporting dashboard
 
-### AI receptionists
+## Pricing
 
-An AI receptionist can answer calls, handle common questions, gather caller details, qualify inquiries, and offer available appointment times. Exact call flows, integrations, coverage, and escalation rules are confirmed during discovery.
+Adintecho uses one all-inclusive pricing structure rather than separate service tiers.
+
+- One-time setup and implementation payment: $1,497
+- Monthly maintenance and management retainer: $497 per month
+- 10DLC registration is included in the $1,497 one-time payment. There is no separate $70 10DLC charge.
+
+## Service details
+
+### Website
+
+The plan includes a responsive, fully functional 5–15 page business website designed to explain the company's offer, capture inquiries, and connect visitors with the appropriate next step.
+
+### AI receptionist and call automation
+
+The service includes an AI receptionist, call answering, missed-call text back, and lead qualification. Exact call flows, integrations, coverage, and escalation rules are confirmed during implementation.
 
 ### CRM and pipeline automation
 
-The CRM can organize contacts, conversations, opportunities, appointments, notes, and follow-up tasks. Workflows can create or update records and move opportunities through defined stages based on confirmed business rules.
+CRM automation can organize contacts, conversations, opportunities, appointments, notes, and follow-up activity according to the business's configured workflow.
 
-### Appointment booking
+### Booking and follow-up
 
-Booking workflows can check configured availability, reserve a time, update the CRM, and send confirmations or reminders. Calendar providers and scheduling rules depend on the client's existing tools and selected scope.
+The service includes a booking calendar, email automation, SMS automation, and review request automation. The required 10DLC registration cost is included in the one-time implementation payment.
 
-### Email and SMS automation
+### AI chatbot
 
-Automations can acknowledge inquiries, confirm appointments, send reminders, follow up with inactive leads, and request reviews. Automated SMS in the United States may require carrier registration and a one-time $70 10DLC registration fee.
+The website includes a company-trained AI chatbot configured around the business's approved information and customer journey.
 
 ### Reporting
 
-Reporting can show lead, booking, response, and workflow activity from connected systems. Available metrics depend on the data sources and integrations included in the final scope.
+The reporting dashboard can show lead, booking, response, and workflow activity from connected systems. Available metrics depend on connected data sources and integrations.
 
 ## Typical workflow
 
-1. A customer contacts the business through a website, form, call, or chat.
-2. The system records the contact and inquiry in a CRM.
-3. The inquiry is qualified according to the business's configured questions and rules.
+1. A customer contacts the business through the website, form, call, or chatbot.
+2. The system records the contact and inquiry in the CRM.
+3. The inquiry is qualified according to configured questions and business rules.
 4. The system can offer an available appointment when appropriate.
 5. Email or SMS confirmation and follow-up can be triggered.
-6. Staff can review the opportunity and recent activity in the connected system.
+6. Staff can review the opportunity and activity in the reporting system.
 
-## Published monthly plans
+## Billing and scope
 
-- Launch Pad: $197 per month. Published inclusions include a five-page website, CRM setup, contact forms, Google Business integration, a basic AI chatbot, mobile optimization, and a booking calendar.
-- Growth Engine: $297 per month. Published inclusions add a ten-page website, CRM sales pipeline, email automation, SMS automation, review request automation, and a company-trained AI chatbot.
-- Autopilot Suite: $397 per month. Published inclusions add a premium website, advanced CRM, AI receptionist, call answering, missed-call text back, lead qualification, and a reporting dashboard.
-
-Plans are prepaid monthly. Processed payments are described as final and non-refundable. Cancellation stops future billing, and service remains active through the end of the paid service month. Current scope, availability, pricing, and terms should always be confirmed at https://adintecho.com/#plans and https://adintecho.com/#terms.
+The $1,497 payment covers initial setup and implementation, including the 10DLC registration cost. The $497 monthly retainer covers ongoing maintenance and management of the service. Current scope, availability, pricing, and terms should always be confirmed at https://adintecho.com/#plans and https://adintecho.com/#terms.
 
 ## Accuracy and interpretation notes
 
 - Adintecho does not guarantee specific revenue, conversion, time-saving, or business results.
 - Interactive examples, activity feeds, dashboards, maps, call transcripts, before-and-after figures, and ROI estimates on the website are simulations or illustrative examples unless explicitly identified as verified live customer data.
-- Integration compatibility and final workflows depend on the client's tools and are confirmed during discovery.
+- Integration compatibility and final workflows depend on the client's tools and are confirmed during implementation.
 - For account-specific, billing, legal, availability, or implementation questions, contact Adintecho directly.
